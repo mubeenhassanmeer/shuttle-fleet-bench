@@ -1,0 +1,29 @@
+{
+ "drive": {
+  "n": 145,
+  "mean_err_s": -0.0,
+  "worst_abs_err_s": 0.317
+ },
+ "axis_change": {
+  "n": 92,
+  "mean_err_s": 0.0,
+  "worst_abs_err_s": 0.054
+ },
+ "platform": {
+  "n": 60,
+  "mean_err_s": 0.004,
+  "worst_abs_err_s": 0.039
+ },
+ "jobs": {
+  "n": 30,
+  "mean_rel_err_pct": 0.04,
+  "worst_abs_rel_err_pct": 0.9,
+  "worst_abs_err_s": 0.49
+ },
+ "held_out_loads_series": {
+  "n": 10,
+  "mean_rel_err_pct": -0.17,
+  "worst_abs_rel_err_pct": 0.84,
+  "note": "c fitted on the open and fenced series only"
+ }
+}
